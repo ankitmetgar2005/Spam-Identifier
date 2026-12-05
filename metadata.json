@@ -1,0 +1,6 @@
+{
+  "name": "Pause",
+  "description": "Calm mobile-first tool that helps people in India pause and spot digital arrest scam messages, screenshots, and video-call pressure before paying or sharing details.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
